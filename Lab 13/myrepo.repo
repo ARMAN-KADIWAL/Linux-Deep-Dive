@@ -1,0 +1,6 @@
+[myrepo]
+name=My Custom Repository
+baseurl=file:///opt/myrepo
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-myrepo
