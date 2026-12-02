@@ -1,9 +1,15 @@
 __pycache__/
 *.pyc
+.venv/
 .env
 .env.*
 *.pem
 *.key
 *.log
-*.img
-.venv/
+!Lab 4/system.log
+backups/
+lab_files/
+system_metrics.json
+ai_insights.json
+optimization_plan.json
+*.png
