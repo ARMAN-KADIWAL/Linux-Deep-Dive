@@ -4,16 +4,16 @@ Linux system administration and automation learning portfolio by ARMAN-KADIWAL.
 
 ## Rebuild status
 
-The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–50; 39 numbered labs (51–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
+The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–60; 29 numbered labs (61–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
 
 | Metric | Result |
 |---|---:|
-| Numbered labs rebuilt (including manual Lab 21) | 50 / 89 |
+| Numbered labs rebuilt (including manual Lab 21) | 60 / 89 |
 | Separate foundation exercises rebuilt | 0 / 24 |
-| Actual source/config/data files | 96 |
-| Bash syntax checks | 52 / 52 |
-| Python syntax checks | 14 / 14 |
-| Local checks (runtime, dry-run, mock and config cases) | 167 / 167 |
+| Actual source/config/data files | 118 |
+| Bash syntax checks | 65 / 65 |
+| Python syntax checks | 16 / 16 |
+| Local checks (runtime, dry-run, mock and config cases) | 206 / 206 |
 | Dependency-blocked scripts | 2 |
 
 ## Lab index
@@ -70,6 +70,16 @@ The repository is being rebuilt in the same source-file-per-lab structure as the
 | [Lab 48](Lab%2048/) | Overview of Linux Services | Mock service dispatch |
 | [Lab 49](Lab%2049/) | Time Synchronization with Chrony | Mock Chrony checks |
 | [Lab 50](Lab%2050/) | Configuring SSH for Remote Access | SSH candidate generation |
+| [Lab 51](Lab%2051/) | Passwordless SSH Authentication | Mock SSH/plan; remote pending |
+| [Lab 52](Lab%2052/) | Configuring NFS File Services | Export/mount candidates |
+| [Lab 53](Lab%2053/) | Configuring Samba File Services | Mock service/plan |
+| [Lab 54](Lab%2054/) | Scheduling Tasks with Cron | Real local backup and cleanup |
+| [Lab 55](Lab%2055/) | Configuring a DHCP Server | Mock DHCP validation |
+| [Lab 56](Lab%2056/) | AI-Enhanced Linux Service Configuration and Automation | Real synthetic ML; review only |
+| [Lab 57](Lab%2057/) | Introduction to Firewall | Firewall plans |
+| [Lab 58](Lab%2058/) | Configuring Iptables and Firewalld | Firewall plans |
+| [Lab 59](Lab%2059/) | Introduction to Open Source Antivirus | Mock ClamAV scans |
+| [Lab 60](Lab%2060/) | Introduction to rkhunter | Mock rkhunter scans |
 
 ## Use
 

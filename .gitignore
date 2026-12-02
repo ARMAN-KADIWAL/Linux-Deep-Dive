@@ -16,3 +16,6 @@ optimization_plan.json
 # Linux performance reports and local sudoers candidates
 system_report_*.csv
 sudoers-candidate.*
+# Local model artifacts and archives
+*.joblib
+*.tar.gz
