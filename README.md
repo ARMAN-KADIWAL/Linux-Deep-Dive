@@ -4,16 +4,16 @@ Linux system administration and automation learning portfolio by ARMAN-KADIWAL.
 
 ## Rebuild status
 
-The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–40; 49 numbered labs (41–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
+The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–50; 39 numbered labs (51–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
 
 | Metric | Result |
 |---|---:|
-| Numbered labs rebuilt (including manual Lab 21) | 40 / 89 |
+| Numbered labs rebuilt (including manual Lab 21) | 50 / 89 |
 | Separate foundation exercises rebuilt | 0 / 24 |
-| Actual source/config/data files | 82 |
-| Bash syntax checks | 40 / 40 |
+| Actual source/config/data files | 96 |
+| Bash syntax checks | 52 / 52 |
 | Python syntax checks | 14 / 14 |
-| Local checks (runtime, dry-run, mock and config cases) | 128 / 128 |
+| Local checks (runtime, dry-run, mock and config cases) | 167 / 167 |
 | Dependency-blocked scripts | 2 |
 
 ## Lab index
@@ -60,6 +60,16 @@ The repository is being rebuilt in the same source-file-per-lab structure as the
 | [Lab 38](Lab%2038/) | Ifup and Ifdown Commands | Mock ifupdown plans |
 | [Lab 39](Lab%2039/) | Understanding Partitions | Live read-only inventory; fdisk pending |
 | [Lab 40](Lab%2040/) | Managing Partitions | Plan/refusal; VM partitioning pending |
+| [Lab 41](Lab%2041/) | Creating Partitions | Plan/refusal; fdisk pending |
+| [Lab 42](Lab%2042/) | Creating File Systems | Plan/refusal; mkfs pending |
+| [Lab 43](Lab%2043/) | Identifying File System Types | Read-only inventory + mock |
+| [Lab 44](Lab%2044/) | Mounting File Systems | Plan/refusal; mounting pending |
+| [Lab 45](Lab%2045/) | Configuring Permanent Mount Points | Mock UUID/type checks; fstab candidate |
+| [Lab 46](Lab%2046/) | Managing Unmounted File Systems | Read-only inventory + mock |
+| [Lab 47](Lab%2047/) | Configuring Logical Volume Manager (LVM) | Plan/refusal; LVM pending |
+| [Lab 48](Lab%2048/) | Overview of Linux Services | Mock service dispatch |
+| [Lab 49](Lab%2049/) | Time Synchronization with Chrony | Mock Chrony checks |
+| [Lab 50](Lab%2050/) | Configuring SSH for Remote Access | SSH candidate generation |
 
 ## Use
 

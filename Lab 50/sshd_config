@@ -1,0 +1,6 @@
+# Candidate snippet for a private lab, not a complete server config.
+Port 2222
+PermitRootLogin no
+PasswordAuthentication no
+PubkeyAuthentication yes
+X11Forwarding no
