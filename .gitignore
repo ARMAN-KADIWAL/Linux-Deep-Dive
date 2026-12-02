@@ -23,3 +23,8 @@ sudoers-candidate.*
 *.crt
 scan_results.txt
 candidate.conf
+# Generated local monitoring artifacts
+*.pkl
+network_traffic.csv
+system_metrics.csv
+anomaly_results.csv

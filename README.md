@@ -4,17 +4,17 @@ Linux system administration and automation learning portfolio by ARMAN-KADIWAL.
 
 ## Rebuild status
 
-The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–80; nine numbered labs (81–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
+The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. All 89 numbered labs (1–89) now have source-based folders; the 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
 
 | Metric | Result |
 |---|---:|
-| Numbered labs rebuilt (including manual Lab 21) | 80 / 89 |
+| Numbered labs rebuilt (including manual Lab 21) | 89 / 89 |
 | Separate foundation exercises rebuilt | 0 / 24 |
-| Actual source/config/data files | 166 |
-| Bash syntax checks | 85 / 85 |
-| Python syntax checks | 19 / 19 |
+| Actual source/config/data files | 194 |
+| Bash syntax checks | 92 / 92 |
+| Python syntax checks | 27 / 27 |
 | PHP syntax checks | 1 / 1 |
-| Local checks (runtime, dry-run, mock and config cases) | 272 / 272 |
+| Local checks (runtime, dry-run, mock and config cases) | 309 / 309 |
 | Dependency-blocked scripts | 2 |
 
 ## Lab index
@@ -101,6 +101,15 @@ The repository is being rebuilt in the same source-file-per-lab structure as the
 | [Lab 78](Lab%2078/) | Setting Up Failover Network | Read-only monitor fixtures |
 | [Lab 79](Lab%2079/) | Introduction to Load Balancing | Real HTTP client; synthetic balancer |
 | [Lab 80](Lab%2080/) | Setting Up Load Balancer Network | HAProxy candidate generator |
+| [Lab 81](Lab%2081/) | AI-Driven High Availability Configuration | Real synthetic forecast; simulation only |
+| [Lab 82](Lab%2082/) | Nagios Installation | Installation plan/refusal |
+| [Lab 83](Lab%2083/) | Installing Pnp4Nagios | Real archive digest checks |
+| [Lab 84](Lab%2084/) | Installing NRPE Agent | NRPE configuration candidates |
+| [Lab 85](Lab%2085/) | NRPE Process and Port Understanding | Real TCP probe; mock process |
+| [Lab 86](Lab%2086/) | Adding a Linux Client to Nagios | Client candidate generation |
+| [Lab 87](Lab%2087/) | Troubleshooting Nagios and NRPE | Mock services; log fixtures |
+| [Lab 88](Lab%2088/) | Setting Up Docker Containers Monitoring | Mock container checks |
+| [Lab 89](Lab%2089/) | AI-Powered Predictive Monitoring and Anomaly Detection | Real synthetic ML and plugin status |
 
 ## Use
 
