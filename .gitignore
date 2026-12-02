@@ -19,3 +19,7 @@ sudoers-candidate.*
 # Local model artifacts and archives
 *.joblib
 *.tar.gz
+# Local TLS artifacts and scan output
+*.crt
+scan_results.txt
+candidate.conf

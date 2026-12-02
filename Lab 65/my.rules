@@ -1,0 +1,3 @@
+-w /etc/passwd -p wa -k identity
+-w /etc/ssh/sshd_config -p wa -k sshd
+-w /var/log/auth.log -p wa -k authlog

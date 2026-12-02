@@ -4,16 +4,16 @@ Linux system administration and automation learning portfolio by ARMAN-KADIWAL.
 
 ## Rebuild status
 
-The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–60; 29 numbered labs (61–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
+The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–70; 19 numbered labs (71–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
 
 | Metric | Result |
 |---|---:|
-| Numbered labs rebuilt (including manual Lab 21) | 60 / 89 |
+| Numbered labs rebuilt (including manual Lab 21) | 70 / 89 |
 | Separate foundation exercises rebuilt | 0 / 24 |
-| Actual source/config/data files | 118 |
-| Bash syntax checks | 65 / 65 |
-| Python syntax checks | 16 / 16 |
-| Local checks (runtime, dry-run, mock and config cases) | 206 / 206 |
+| Actual source/config/data files | 143 |
+| Bash syntax checks | 76 / 76 |
+| Python syntax checks | 18 / 18 |
+| Local checks (runtime, dry-run, mock and config cases) | 240 / 240 |
 | Dependency-blocked scripts | 2 |
 
 ## Lab index
@@ -80,6 +80,16 @@ The repository is being rebuilt in the same source-file-per-lab structure as the
 | [Lab 58](Lab%2058/) | Configuring Iptables and Firewalld | Firewall plans |
 | [Lab 59](Lab%2059/) | Introduction to Open Source Antivirus | Mock ClamAV scans |
 | [Lab 60](Lab%2060/) | Introduction to rkhunter | Mock rkhunter scans |
+| [Lab 61](Lab%2061/) | Scanning and Dealing with Open Ports | Local inventory; mocked scan |
+| [Lab 62](Lab%2062/) | Securing the SSH Protocol | SSH candidate only |
+| [Lab 63](Lab%2063/) | Automating Firewall Rules with Scripts | Connection-count fixture review |
+| [Lab 64](Lab%2064/) | AI-Driven Threat Detection and Security Automation | Real synthetic ML; mock APT |
+| [Lab 65](Lab%2065/) | Final Project - Linux Security Automation | Inventory and mock scans |
+| [Lab 66](Lab%2066/) | Understanding Web Servers | Mock service dispatch |
+| [Lab 67](Lab%2067/) | Setting Up a Basic Apache Server | Real isolated Apache HTTP |
+| [Lab 68](Lab%2068/) | Configuring Apache with SSL | Real certificate and HTTPS |
+| [Lab 69](Lab%2069/) | SSL Certificates in a Real-world Scenario | Mock Certbot renewal |
+| [Lab 70](Lab%2070/) | Configuring Virtual Hosts on Apache | Real virtual-host routing + staged config |
 
 ## Use
 
