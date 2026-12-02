@@ -1,0 +1,6 @@
+# Legacy ifupdown candidate; use only dedicated test NICs.
+auto bond0
+iface bond0 inet dhcp
+    bond-mode active-backup
+    bond-slaves eth0 eth1
+    bond-miimon 100

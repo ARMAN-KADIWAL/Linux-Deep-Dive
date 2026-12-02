@@ -1,0 +1,9 @@
+[Unit]
+Description=Review bonding configuration (plan only)
+After=network.target
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/setup-bonding.sh
+NoNewPrivileges=yes
+[Install]
+WantedBy=multi-user.target

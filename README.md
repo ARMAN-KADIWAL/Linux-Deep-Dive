@@ -4,16 +4,17 @@ Linux system administration and automation learning portfolio by ARMAN-KADIWAL.
 
 ## Rebuild status
 
-The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–70; 19 numbered labs (71–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
+The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–80; nine numbered labs (81–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
 
 | Metric | Result |
 |---|---:|
-| Numbered labs rebuilt (including manual Lab 21) | 70 / 89 |
+| Numbered labs rebuilt (including manual Lab 21) | 80 / 89 |
 | Separate foundation exercises rebuilt | 0 / 24 |
-| Actual source/config/data files | 143 |
-| Bash syntax checks | 76 / 76 |
-| Python syntax checks | 18 / 18 |
-| Local checks (runtime, dry-run, mock and config cases) | 240 / 240 |
+| Actual source/config/data files | 166 |
+| Bash syntax checks | 85 / 85 |
+| Python syntax checks | 19 / 19 |
+| PHP syntax checks | 1 / 1 |
+| Local checks (runtime, dry-run, mock and config cases) | 272 / 272 |
 | Dependency-blocked scripts | 2 |
 
 ## Lab index
@@ -90,6 +91,16 @@ The repository is being rebuilt in the same source-file-per-lab structure as the
 | [Lab 68](Lab%2068/) | Configuring Apache with SSL | Real certificate and HTTPS |
 | [Lab 69](Lab%2069/) | SSL Certificates in a Real-world Scenario | Mock Certbot renewal |
 | [Lab 70](Lab%2070/) | Configuring Virtual Hosts on Apache | Real virtual-host routing + staged config |
+| [Lab 71](Lab%2071/) | Installing MySQL Server | Distro installation plans |
+| [Lab 72](Lab%2072/) | Managing MySQL Databases with PhpMyAdmin | Plan/refusal + PHP lint |
+| [Lab 73](Lab%2073/) | Installing and Configuring Squid Proxy Server | ACL candidates |
+| [Lab 74](Lab%2074/) | Basic Configuration and Real-world Scenario of Squid | Real scratch gzip archives |
+| [Lab 75](Lab%2075/) | Introduction to Bonding and Teaming | Bonding plans |
+| [Lab 76](Lab%2076/) | Setting Up Teaming Network | Mock team state + JSON |
+| [Lab 77](Lab%2077/) | Introduction to Failover | Failover snapshots |
+| [Lab 78](Lab%2078/) | Setting Up Failover Network | Read-only monitor fixtures |
+| [Lab 79](Lab%2079/) | Introduction to Load Balancing | Real HTTP client; synthetic balancer |
+| [Lab 80](Lab%2080/) | Setting Up Load Balancer Network | HAProxy candidate generator |
 
 ## Use
 

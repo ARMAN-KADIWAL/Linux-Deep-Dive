@@ -1,0 +1,11 @@
+[Unit]
+Description=Read-only Failover Network Monitor
+After=network.target
+[Service]
+ExecStart=/usr/local/bin/failover-monitor.sh
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+[Install]
+WantedBy=multi-user.target
