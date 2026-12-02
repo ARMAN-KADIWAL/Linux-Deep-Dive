@@ -4,16 +4,16 @@ Linux system administration and automation learning portfolio by ARMAN-KADIWAL.
 
 ## Rebuild status
 
-The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–20; 69 numbered labs (21–89) and 24 separate foundation exercises remain to be implemented. No placeholders or copied course PDFs.
+The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–30; 59 numbered labs (31–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
 
 | Metric | Result |
 |---|---:|
-| Numbered labs with source files | 20 / 89 |
+| Numbered labs rebuilt (including manual Lab 21) | 30 / 89 |
 | Separate foundation exercises rebuilt | 0 / 24 |
-| Actual source/config/data files | 43 |
-| Bash syntax checks | 22 / 22 |
-| Python syntax checks | 9 / 9 |
-| Local execution checks (including dry-run and mock cases) | 55 / 55 |
+| Actual source/config/data files | 63 |
+| Bash syntax checks | 30 / 30 |
+| Python syntax checks | 14 / 14 |
+| Local checks (runtime, dry-run, mock and config cases) | 90 / 90 |
 | Dependency-blocked scripts | 2 |
 
 ## Lab index
@@ -40,6 +40,16 @@ The repository is being rebuilt in the same source-file-per-lab structure as the
 | [Lab 18](Lab%2018/) | Querying and Verifying a Package | Mock/plan checks; RPM VM pending |
 | [Lab 19](Lab%2019/) | Removing Packages with YUM and RPM | Mock/plan checks; RPM VM pending |
 | [Lab 20](Lab%2020/) | Compiling Software from Source Code | Local C build fixture; Apache pending |
+| [Lab 21](Lab%2021/) | Booting into Single-User Mode | Manual VM pending |
+| [Lab 22](Lab%2022/) | System Performance Reporting | Local CSV checks |
+| [Lab 23](Lab%2023/) | Managing Processes | Local child process checks |
+| [Lab 24](Lab%2024/) | Checking and Changing Run Levels | Plan only; VM pending |
+| [Lab 25](Lab%2025/) | Copying Files Between Systems | Local files; mock SSH |
+| [Lab 26](Lab%2026/) | Managing User Permissions with Sudoers | Local visudo; install pending |
+| [Lab 27](Lab%2027/) | Automating System Performance Optimization | Local ML and child priority; service pending |
+| [Lab 28](Lab%2028/) | Creating a Resource Management Dashboard | Local dashboard and alerts |
+| [Lab 29](Lab%2029/) | Case Study: Implementing an Automated Linux Admin System | Local fixture automation |
+| [Lab 30](Lab%2030/) | Configuring Networking in Linux | Config parse; live network pending |
 
 ## Use
 

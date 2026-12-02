@@ -1,0 +1,13 @@
+[Unit]
+Description=System optimization recommendations (read-only)
+
+[Service]
+Type=oneshot
+ExecStart=/opt/linux-lab/.venv/bin/python /opt/linux-lab/optimize.py
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

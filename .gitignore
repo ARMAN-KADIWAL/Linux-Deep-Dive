@@ -13,3 +13,6 @@ system_metrics.json
 ai_insights.json
 optimization_plan.json
 *.png
+# Linux performance reports and local sudoers candidates
+system_report_*.csv
+sudoers-candidate.*
