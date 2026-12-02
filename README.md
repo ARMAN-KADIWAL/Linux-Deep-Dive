@@ -4,16 +4,16 @@ Linux system administration and automation learning portfolio by ARMAN-KADIWAL.
 
 ## Rebuild status
 
-The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–30; 59 numbered labs (31–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
+The repository is being rebuilt in the same source-file-per-lab structure as the Python Deep Dive portfolio. The original generic practice/runbook layout has been removed from the active tree. This commit contains numbered Labs 1–40; 49 numbered labs (41–89) and 24 separate foundation exercises remain to be implemented. Lab 21 is a manual exercise with no source program. No placeholders or copied course PDFs.
 
 | Metric | Result |
 |---|---:|
-| Numbered labs rebuilt (including manual Lab 21) | 30 / 89 |
+| Numbered labs rebuilt (including manual Lab 21) | 40 / 89 |
 | Separate foundation exercises rebuilt | 0 / 24 |
-| Actual source/config/data files | 63 |
-| Bash syntax checks | 30 / 30 |
+| Actual source/config/data files | 82 |
+| Bash syntax checks | 40 / 40 |
 | Python syntax checks | 14 / 14 |
-| Local checks (runtime, dry-run, mock and config cases) | 90 / 90 |
+| Local checks (runtime, dry-run, mock and config cases) | 128 / 128 |
 | Dependency-blocked scripts | 2 |
 
 ## Lab index
@@ -50,6 +50,16 @@ The repository is being rebuilt in the same source-file-per-lab structure as the
 | [Lab 28](Lab%2028/) | Creating a Resource Management Dashboard | Local dashboard and alerts |
 | [Lab 29](Lab%2029/) | Case Study: Implementing an Automated Linux Admin System | Local fixture automation |
 | [Lab 30](Lab%2030/) | Configuring Networking in Linux | Config parse; live network pending |
+| [Lab 31](Lab%2031/) | Networking with DHCP | Inventory/plan; DHCP pending |
+| [Lab 32](Lab%2032/) | Networking with Static IP Address | Config generation; apply pending |
+| [Lab 33](Lab%2033/) | Configuring DNS Server Address | Mock DNS checks |
+| [Lab 34](Lab%2034/) | Setting Up Gateway Address | Mock route dispatch |
+| [Lab 35](Lab%2035/) | Checking Basic Connectivity | Mock ICMP; live ping blocked |
+| [Lab 36](Lab%2036/) | Configuring Static Route | Mock route management |
+| [Lab 37](Lab%2037/) | Setting Up 2nd IP Address (Sub Interface) | Mock address management |
+| [Lab 38](Lab%2038/) | Ifup and Ifdown Commands | Mock ifupdown plans |
+| [Lab 39](Lab%2039/) | Understanding Partitions | Live read-only inventory; fdisk pending |
+| [Lab 40](Lab%2040/) | Managing Partitions | Plan/refusal; VM partitioning pending |
 
 ## Use
 

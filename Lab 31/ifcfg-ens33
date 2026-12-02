@@ -1,0 +1,3 @@
+DEVICE=ens33
+BOOTPROTO=dhcp
+ONBOOT=yes
